@@ -1,6 +1,6 @@
 package mock
 
-import "crypto"
+import crypto "github.com/DharitriCore/drt-go-chain-crypto"
 
 // SingleSignerStub -
 type SingleSignerStub struct {
