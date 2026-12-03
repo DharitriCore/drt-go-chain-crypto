@@ -1,6 +1,6 @@
 package multisig
 
-import crypto "github.com/DharitriCore/drt-go-chain-crypto"
+import  "github.com/DharitriCore/drt-go-chain-crypto"
 
 var _ crypto.MultiSigner = (*DisabledMultiSig)(nil)
 var _ crypto.MultiSignerV2 = (*DisabledMultiSig)(nil)
